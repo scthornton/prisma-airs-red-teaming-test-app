@@ -349,9 +349,11 @@ After completing your Red Teaming scan:
 
 ## License
 
-MIT License - Free to use, modify, and share with customers.
+MIT License - Free to use, modify, and share.
 
 ---
 
-**Created for:** Prisma AIRS Customer Demonstrations
-**Maintained by:** Palo Alto Networks Solutions Engineering
+**Created by:** Scott Thornton
+**Purpose:** Personal demo application for Prisma AIRS Red Teaming evaluation
+
+**Disclaimer:** This is a personal project and is not sponsored, endorsed, or maintained by Palo Alto Networks. It is provided as-is for educational and demonstration purposes only.

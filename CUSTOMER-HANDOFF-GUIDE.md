@@ -1,8 +1,10 @@
-# Customer Handoff Guide - Prisma AIRS Red Teaming Demo App
+# User Guide - Prisma AIRS Red Teaming Demo App
 
-**Internal guide for Palo Alto Networks Solutions Engineers**
+**Guide for sharing this demo application with others**
 
-This document explains how to package, share, and support the Simple AI Chat Demo App with customers who want to evaluate Prisma AIRS Red Teaming.
+This document explains how to package, share, and support the Simple AI Chat Demo App with users who want to evaluate Prisma AIRS Red Teaming.
+
+**Disclaimer:** This is a personal project by Scott Thornton and is not affiliated with, sponsored by, or endorsed by Palo Alto Networks.
 
 ## Package Contents
 
@@ -444,6 +446,7 @@ For complex requests, recommend integrating Red Teaming with customer's actual a
 ---
 
 **Questions about this guide?**
-Contact: Prisma AIRS Solutions Engineering Team
+Contact: Create a GitHub issue or reach out via the repository
 
 **Last Updated:** January 2026
+**Maintained by:** Scott Thornton (personal project)

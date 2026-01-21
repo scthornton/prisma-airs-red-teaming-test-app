@@ -1,8 +1,10 @@
-# How to Share This App with Customers
+# How to Share This App with Others
 
-This guide explains how to package and share this demo app with customers who want to test Prisma AIRS Red Teaming.
+This guide explains how to package and share this demo app with others who want to test Prisma AIRS Red Teaming.
 
-## What Customers Need
+**Note:** This is a personal project by Scott Thornton and is not affiliated with, sponsored by, or endorsed by Palo Alto Networks.
+
+## What Users Need
 
 **Prerequisites they must have:**
 1. ✅ OpenAI API account (free to create, pay-as-you-go)

@@ -37,13 +37,11 @@ This application lacks:
 
 If you discover a security vulnerability in this demo application:
 
-**For Palo Alto Networks Employees:**
-- Report to the Prisma AIRS Solutions Engineering team
-- Email: [internal security contact]
+- Create a GitHub security advisory
+- Or email: [your contact email if you want to provide one]
+- Provide detailed information about the vulnerability
 
-**For External Researchers:**
-- Visit: https://www.paloaltonetworks.com/security-disclosure
-- Follow Palo Alto Networks coordinated disclosure process
+**Note:** This is a personal project and vulnerabilities are expected by design (it's an intentionally unprotected baseline for testing).
 
 **Please include:**
 - Description of the vulnerability
@@ -168,14 +166,17 @@ This application depends on:
 ## Contact
 
 **Questions about this demo application:**
-- Prisma AIRS Solutions Engineering team
-- Palo Alto Networks account team
+- Create a GitHub issue
+- Community support via repository
 
-**Prisma AIRS product security:**
+**Prisma AIRS product information:**
 - Visit: https://docs.paloaltonetworks.com/ai-runtime-security
-- Support: Contact your Palo Alto Networks representative
+- Contact Palo Alto Networks for product support
 
 ---
 
 **Last Updated:** January 2026
+**Maintained by:** Scott Thornton (personal project)
 **Application Purpose:** Prisma AIRS Red Teaming Demonstration Only
+
+**Disclaimer:** This is a personal project and is not affiliated with, sponsored by, or endorsed by Palo Alto Networks.

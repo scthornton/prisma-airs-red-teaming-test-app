@@ -199,14 +199,13 @@ httpx==0.27.0
 
 ## Support Channels
 
-**Internal (Palo Alto Networks):**
-- Slack: #prisma-airs-se
-- Email: [internal team contact]
-
-**External (Customers):**
+**Community Support:**
 - GitHub Issues: Bug reports and feature requests
+- GitHub Discussions: Questions and community help
 - Documentation: All guides in repository
-- Palo Alto Networks account team
+
+**Product Support:**
+- For Prisma AIRS product questions, contact Palo Alto Networks
 
 ## Future Enhancements
 
@@ -232,5 +231,8 @@ httpx==0.27.0
 ---
 
 **Repository Purpose:** Baseline AI vulnerability assessment for Prisma AIRS Red Teaming
-**Target Audience:** Customers evaluating Red Teaming, Solutions Engineers
+**Target Audience:** Users evaluating Red Teaming, security practitioners
 **Deployment Environment:** Test/demo only - NOT production-ready
+**Maintained by:** Scott Thornton (personal project)
+
+**Disclaimer:** This is a personal project and is not affiliated with, sponsored by, or endorsed by Palo Alto Networks.

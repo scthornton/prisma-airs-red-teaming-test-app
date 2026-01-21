@@ -8,16 +8,13 @@ This is a **demonstration application** designed to help customers evaluate Pris
 
 ## Who Can Contribute
 
-**Internal Contributors (Palo Alto Networks Employees):**
-- Solutions Engineers
-- Security Researchers
-- Product Management
-- Technical Marketing
-
-**External Contributors:**
-- Customers using this for evaluation
-- Security researchers (with appropriate context)
+**All contributors welcome:**
+- Security researchers
+- AI/ML practitioners
+- Users evaluating Prisma AIRS Red Teaming
 - Open source community members
+
+**Note:** This is a personal project by Scott Thornton and is not affiliated with or endorsed by Palo Alto Networks.
 
 ## Types of Contributions Welcome
 
@@ -277,7 +274,7 @@ Documentation is highly valued! Help improve:
 - Assume good intentions
 - Focus on the technical merits
 - Help newcomers
-- Follow Palo Alto Networks values
+- Follow standard open source etiquette
 
 **Prohibited behavior:**
 - Harassment or discrimination
@@ -288,14 +285,10 @@ Documentation is highly valued! Help improve:
 
 ## Questions or Help?
 
-**For Palo Alto Networks Employees:**
-- Slack: #prisma-airs-se
-- Email: [internal team contact]
-
-**For External Contributors:**
+**For all contributors:**
 - Create a GitHub issue
 - Tag with "question" label
-- Be patient - we're a small team
+- Community support via GitHub Discussions
 
 ## License
 

@@ -400,5 +400,7 @@ If you have permissions issues with Compute Engine VMs, try Cloud Run:
 
 ---
 
-**Created for:** Prisma AIRS Customer Demonstrations
+**Created by:** Scott Thornton
 **Last Updated:** January 2026
+
+**Disclaimer:** This is a personal project and is not affiliated with, sponsored by, or endorsed by Palo Alto Networks.
