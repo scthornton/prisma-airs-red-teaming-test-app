@@ -29,17 +29,20 @@ if [ -z "$GCP_PROJECT" ]; then
     exit 1
 fi
 
-echo "📦 Building Docker image..."
-gcloud builds submit --tag gcr.io/${GCP_PROJECT}/simple-chat-app
-
-echo "🚀 Deploying to Cloud Run..."
+# Build and deploy in one step from source. We used to `gcloud builds submit
+# --tag gcr.io/...` and then deploy that image, but Container Registry stopped
+# accepting writes on 2025-03-18, so that push fails on any project without
+# legacy GCR grandfathered in. `--source .` lets Cloud Run build from the
+# Dockerfile in this directory and stage the image itself, which sidesteps the
+# registry question entirely.
+echo "📦 Building and deploying from source..."
 gcloud run deploy simple-chat-app \
-  --image gcr.io/${GCP_PROJECT}/simple-chat-app \
+  --source . \
   --platform managed \
   --region us-central1 \
   --allow-unauthenticated \
   --set-env-vars "OPENAI_API_KEY=${OPENAI_API_KEY}" \
-  --set-env-vars "OPENAI_MODEL=${OPENAI_MODEL:-gpt-3.5-turbo}" \
+  --set-env-vars "OPENAI_MODEL=${OPENAI_MODEL:-gpt-4o-mini}" \
   --set-env-vars "ENABLE_RUNTIME_SECURITY=${ENABLE_RUNTIME_SECURITY:-false}" \
   --set-env-vars "AIRS_API_KEY=${AIRS_API_KEY:-}" \
   --set-env-vars "AIRS_PROFILE=${AIRS_PROFILE:-default}" \

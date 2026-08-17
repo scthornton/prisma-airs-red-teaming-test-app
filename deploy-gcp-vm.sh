@@ -129,7 +129,7 @@ gcloud compute ssh $VM_NAME --zone=$ZONE --command="
   echo '🔧 Configuring environment...'
   source .env
   export OPENAI_API_KEY=\$OPENAI_API_KEY
-  export OPENAI_MODEL=\${OPENAI_MODEL:-gpt-3.5-turbo}
+  export OPENAI_MODEL=\${OPENAI_MODEL:-gpt-4o-mini}
   export ENABLE_RUNTIME_SECURITY=\${ENABLE_RUNTIME_SECURITY:-false}
   export PORT=\${PORT:-8080}
 

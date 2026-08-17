@@ -62,7 +62,7 @@ Last Updated: January 2026
 
 **Environment Variables:**
 - `OPENAI_API_KEY` - Required for all deployments
-- `OPENAI_MODEL` - Optional (default: gpt-3.5-turbo)
+- `OPENAI_MODEL` - Optional (default: gpt-4o-mini)
 - `PORT` - Optional (default: 8080)
 
 ## Excluded from Repository

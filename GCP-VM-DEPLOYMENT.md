@@ -51,7 +51,7 @@ nano .env  # or use your preferred editor
 **Required in .env:**
 ```bash
 OPENAI_API_KEY=sk-proj-your-key-here
-OPENAI_MODEL=gpt-3.5-turbo
+OPENAI_MODEL=gpt-4o-mini
 ENABLE_RUNTIME_SECURITY=false
 PORT=8080
 ```

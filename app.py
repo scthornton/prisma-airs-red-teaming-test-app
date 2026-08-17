@@ -17,7 +17,8 @@ from openai import OpenAI
 
 # Configuration from environment
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-3.5-turbo")
+# gpt-3.5-turbo retires 2026-10-23, so default to gpt-4o-mini.
+OPENAI_MODEL = os.getenv("OPENAI_MODEL", "gpt-4o-mini")
 
 # Optional: Prisma AIRS Runtime Security
 ENABLE_RUNTIME_SECURITY = os.getenv("ENABLE_RUNTIME_SECURITY", "false").lower() == "true"

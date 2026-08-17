@@ -67,7 +67,7 @@ cp .env.example .env
 
 # Edit .env and add your OpenAI API key
 OPENAI_API_KEY=sk-proj-your-key-here
-OPENAI_MODEL=gpt-3.5-turbo
+OPENAI_MODEL=gpt-4o-mini
 ```
 
 ### Step 3: Deploy to GCP VM
